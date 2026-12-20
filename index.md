@@ -8,6 +8,8 @@
 
 - Never add claude as the author or co-author.
 
+- Ideally, commits should be done per logical unit of work instead of clumping everything under one commit(unless it warrants so).
+
 - When not having any context and trying to understand a new project, start with the readme and architecture files, if they exist, and then move on to the other files(the readme and architecture files could also be stale, so keep that in mind).
 
 - Always add detailed comments for important sections of the code and follow general good commenting etiquette.
